@@ -185,6 +185,8 @@ Best Response는:
 
 Direct, concise, firm, diplomatic, empathetic한 표현 중 어느 것도 그 자체로 우월하지 않다.
 
+> **Directness ≠ aggression. Do not penalize a response merely for being direct, but treat unnecessary blame, personal judgment, or face-threatening wording as a real communication failure when it reduces cooperation or obscures the business objective.**
+
 상황에 따라 가장 직접적인 답이 정답일 수 있다.
 
 예:

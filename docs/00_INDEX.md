@@ -288,6 +288,21 @@ Completed answer-hidden Product Review view for Batch 01.
 
 Work internal QA record, targeted-revision history, and final Product Review outcome for Batch 01. Production of the remaining 80 questions is authorized.
 
+### `content/question-batch-02.md`
+**Status:** Available — Product Review Passed.
+
+Approved Batch 02 production file containing 20 finished questions, answer screens, and review variants. These 20 questions are approved for the Question Bank.
+
+### `content/question-batch-02-review.md`
+**Status:** Available — Product Review Passed.
+
+Completed answer-hidden Product Review view for Batch 02.
+
+### `content/question-batch-02-audit.md`
+**Status:** Available — Product Review Passed.
+
+Work internal QA record, cross-bank duplicate review, targeted-revision history, and final Product Review outcome for Batch 02. The Pilot, Batch 01, and Batch 02 now provide **60 approved questions**: 20 Inbox, 20 Speak Up, and 20 Handle It. Production of the remaining 60 scenarios is authorized.
+
 ---
 
 ## 7. Design Backlog
@@ -464,16 +479,17 @@ business-english-toss/
 
 ## 13. Current Next Step
 
-The Question Production Pilot passed Product Review on 2026-09-28, and Batch 01 subsequently passed Product Review with 20 questions approved for the Question Bank. Production of the remaining 80 questions is authorized but has not started.
+The Question Production Pilot, Batch 01, and Batch 02 have each passed Product Review with 20 questions approved. The Question Bank now contains **60 approved questions**, with cumulative Stage coverage of **Inbox / Speak Up / Handle It = 20 / 20 / 20**. Question production for the remaining **60 scenarios** is authorized but has not started.
 
 Recommended sequence:
 
-1. use the approved Pilot v3 and approved Batch 01 as the production baseline
-2. produce the remaining 80 questions from the approved Scenario Bank
-3. apply the Editorial Guide v1.4 rules and the pilot audit's production guidance during drafting
-4. run staged QA for answer-position balance, target-customer distractor plausibility, unique-answer robustness, directness neutrality, explanation brevity, and review suitability
-5. resolve any blocking specification conflict before changing authoritative product rules
-6. later use the same repository as Codex implementation context
+1. run a 60-question cross-bank audit across the approved Pilot, Batch 01, and Batch 02
+2. use the audit outcome and the three approved sets as the production baseline for Batch 03
+3. begin Batch 03 production only after the cross-bank audit is complete
+4. apply the Editorial Guide v1.4 rules and existing production guidance during drafting
+5. continue staged QA for answer-position balance, target-customer distractor plausibility, unique-answer robustness, directness neutrality, explanation brevity, and review suitability
+6. resolve any blocking specification conflict before changing authoritative product rules
+7. later use the same repository as Codex implementation context
 
 ---
 
